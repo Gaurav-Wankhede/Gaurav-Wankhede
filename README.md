@@ -38,8 +38,8 @@
 <!-- TOP NAVIGATION & CREDENTIALS BADGES (SVG ONLY, ZERO EMOJIS) -->
 <p align="center">
   <a href="https://www.gauravwankhede.com/"><img src="https://img.shields.io/badge/PORTFOLIO-gauravwankhede.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8&labelColor=020617" alt="Portfolio Website" /></a>
-  <a href="https://www.youtube.com/@GauravsDecode"><img src="https://img.shields.io/badge/YOUTUBE-TECHVERSE-0f172a?style=for-the-badge&logo=youtube&logoColor=ef4444&labelColor=020617" alt="Gaurav's Decode" /></a>
-  <a href="https://www.youtube.com/@GauravsBlueprint"><img src="https://img.shields.io/badge/YOUTUBE-BOOKVERSE-0f172a?style=for-the-badge&logo=youtube&logoColor=f59e0b&labelColor=020617" alt="Gaurav's Blueprint" /></a>
+  <a href="https://www.youtube.com/@GauravsDecode"><img src="https://img.shields.io/badge/YOUTUBE-GAURAV's-DECODE-0f172a?style=for-the-badge&logo=youtube&logoColor=ef4444&labelColor=020617" alt="Gaurav's Decode" /></a>
+  <a href="https://www.youtube.com/@GauravsBlueprint"><img src="https://img.shields.io/badge/YOUTUBE-GAURAV's-BLUEPRINT-0f172a?style=for-the-badge&logo=youtube&logoColor=f59e0b&labelColor=020617" alt="Gaurav's Blueprint" /></a>
   <a href="https://www.linkedin.com/in/wankhede-gaurav/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=0ea5e9&labelColor=020617" alt="LinkedIn" /></a>
   <a href="https://x.com/GauravWankhedeX"><img src="https://img.shields.io/badge/X-Follow-0f172a?style=for-the-badge&logo=x&logoColor=ffffff&labelColor=020617" alt="Twitter X" /></a>
   <a href="https://discord.gg/fD94w8f"><img src="https://img.shields.io/badge/DISCORD-Community-0f172a?style=for-the-badge&logo=discord&logoColor=5865F2&labelColor=020617" alt="Discord" /></a>
